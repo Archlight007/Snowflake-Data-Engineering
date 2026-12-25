@@ -37,4 +37,12 @@ INSERT INTO EMPLOYEE VALUES
 (105, 'Karan', 'IT', 85000, '2022-08-25');
 
 
+--------------- Q1. Finding department-wise employee count ---------------
+SELECT DEPARTMENT, COUNT(*) FROM EMPLOYEE
+GROUP BY DEPARTMENT;
 
+
+--------------- UPDATING EMPLOYEE'S SALARY ---------------
+UPDATE EMPLOYEE
+SET SALARY = 50000
+WHERE EMP_ID = 102;
