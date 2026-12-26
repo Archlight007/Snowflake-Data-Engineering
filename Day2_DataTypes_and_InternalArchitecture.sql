@@ -32,3 +32,41 @@ SELECT DATEDIFF(
 SELECT YEAR(CURRENT_DATE());                -- OUTPUT => 2026
 
 SELECT MONTH(CURRENT_DATE());               -- OUTPUT => 12
+
+
+---------------- BOOLEAN DATATYPE ----------------
+CREATE TABLE STATUS_TEST(
+    ID INT,
+    IS_ACTIVE BOOLEAN
+);
+
+INSERT INTO STATUS_TEST VALUES
+(1, TRUE),
+(2, FALSE);
+
+
+---------------- SEMI-STRUCTURED DATATYPES (Very-Imp) ----------------
+/*
+Data type	     Purpose
+VARIANT	         Flexible semi-structured values
+OBJECT	         Key-value pairs
+ARRAY	         Collection of values
+*/
+CREATE TABLE CUSTOMER_JSON(
+    CUSTOMER_ID INT,
+    DETAILS VARIANT
+);
+
+INSERT INTO CUSTOMER_JSON
+SELECT 101, PARSE_JSON(
+    '{"Name":"Amit", "City":"Noida", "Age": 32}'
+);
+
+SELECT
+    CUSTOMER_ID,
+    DETAILS:Name::STRING AS NAME,
+    DETAILS:CITY::STRING AS CITY,
+    DETAILS:Age::INT AS AGE
+FROM CUSTOMER_JSON;
+
+-- This is particularly useful when ingesting API responses and JSON files.
