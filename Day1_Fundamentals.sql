@@ -1,4 +1,4 @@
---------------- CREATING DATABSE ---------------
+--------------- CREATING DATABASE ---------------
 CREATE DATABASE COMPANY_DB;
 USE DATABASE COMPANY_DB;
 
