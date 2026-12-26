@@ -1,0 +1,7 @@
+---------------- NUMERIC DATATYPES ----------------
+CREATE TABLE NUMERIC_TEST(
+    EMP_ID NUMBER(10,0),
+    SALARY NUMBER(10,2),
+    BONUS FLOAT
+);
+
