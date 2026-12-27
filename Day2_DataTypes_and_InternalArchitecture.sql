@@ -70,3 +70,16 @@ SELECT
 FROM CUSTOMER_JSON;
 
 -- This is particularly useful when ingesting API responses and JSON files.
+
+
+---------------- CLUSTERING KEYS ----------------
+CREATE TABLE SALES (
+    SALES_ID INT,
+    CUSTOMER_ID INT,
+    SALES_DATE DATE,
+    AMOUNT NUMBER(12,2)
+)
+CLUSTER BY (SALES_DATE);
+
+ALTER TABLE SALES
+CLUSTER BY (SALES_DATE);
