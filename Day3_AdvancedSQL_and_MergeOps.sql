@@ -42,7 +42,30 @@ FROM EMPLOYEE;
 
 ---------------- ROW NUMBER ----------------
 SELECT EMP_NAME, SALARY,
-    ROW_NUMBER() OVER (
-        ORDER BY SALARY DESC
-    ) AS ROW_NUM
+       ROW_NUMBER() OVER (
+            ORDER BY SALARY DESC
+        ) AS ROW_NUM
 FROM EMPLOYEE;
+
+
+---------------- RANK ----------------
+SELECT EMP_NAME, SALARY,
+       RANK() OVER(
+            ORDER BY SALARY DESC
+       ) AS RNK
+FROM EMPLOYEE;
+
+
+---------------- DENSE RANK ----------------
+SELECT EMP_NAME, SALARY,
+       DENSE_RANK() OVER(
+            ORDER BY SALARY DESC
+       ) AS DENSE_RNK
+FROM EMPLOYEE;
+
+
+---------------- SECOND HIGHEST SALARY ----------------
+SELECT * FROM EMPLOYEE
+QUALIFY DENSE_RANK() OVER(
+    ORDER BY SALARY DESC
+) = 2;
