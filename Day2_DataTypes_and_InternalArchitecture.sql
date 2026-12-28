@@ -103,3 +103,13 @@ CREATE TABLE SALES(
     SALES_DATE DATE,
     IS_ACTIVE BOOLEAN
 );
+
+INSERT INTO SALES VALUES
+(1,'Amit','Laptop',1,65000,'2025-01-10',TRUE),
+(2,'Neha','Mobile',2,40000,'2025-01-12',TRUE),
+(3,'Rahul','TV',1,35000,'2025-02-15',TRUE),
+(4,'Priya','Laptop',2,130000,'2025-02-18',TRUE),
+(5,'Karan','Tablet',1,25000,'2025-03-10',FALSE),
+(6,'Riya','Mobile',3,60000,'2025-03-12',TRUE),
+(7,'Arjun','Laptop',1,70000,'2025-04-15',TRUE),
+(8,'Sneha','TV',2,80000,'2025-04-20',TRUE);
