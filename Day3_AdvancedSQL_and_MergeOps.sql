@@ -1,0 +1,11 @@
+USE WAREHOUSE dev_wh;
+USE DATABASE COMPANY_DB;
+USE SCHEMA HR_SCHEMA;
+
+
+---------------- CTE ----------------
+WITH CTE_EMP AS (
+    SELECT * FROM EMPLOYEE
+)
+
+SELECT * FROM CTE_EMP;
