@@ -71,7 +71,7 @@ QUALIFY DENSE_RANK() OVER(
 ) = 2;
 
 
----------------- QUALIFY ----------------
+---------------- QUALIFY (TRADITIONAL APPROACH) ----------------
 WITH RANKED_EMP AS(
     SELECT * ,
     ROW_NUMBER() OVER(
@@ -80,4 +80,11 @@ WITH RANKED_EMP AS(
     FROM EMPLOYEE
 )
 SELECT * FROM RANKED_EMP
-WHERE RN = 1
+WHERE RN = 1;
+
+
+---------------- QUALIFY (SNOWFAKE APPROACH) ----------------
+SELECT * FROM EMPLOYEE
+QUALIFY ROW_NUMBER() OVER(
+    ORDER BY SALARY DESC
+) = 1;
