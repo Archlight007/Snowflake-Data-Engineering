@@ -92,3 +92,6 @@ SELECT
     RAW_DATA:department::STRING AS DEPARTMENT,
     RAW_DATA:salary::NUMBER AS SALARY
 FROM EMPLOYEE_JSON;
+
+
+---------------- PARQUET FILE INGESTION ----------------
