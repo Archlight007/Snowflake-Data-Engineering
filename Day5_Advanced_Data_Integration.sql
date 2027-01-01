@@ -125,3 +125,5 @@ FILE_FORMAT = (TYPE = 'PARQUET')
 
 
 ---------------- SNOWFLAKE METADATA COUMNS ----------------
+
+--
