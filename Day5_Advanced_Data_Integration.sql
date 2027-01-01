@@ -122,3 +122,6 @@ FROM(
     FROM @PARQUET_STAGE
 )
 FILE_FORMAT = (TYPE = 'PARQUET')
+
+
+---------------- SNOWFLAKE METADATA COUMNS ----------------
